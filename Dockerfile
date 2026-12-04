@@ -2,7 +2,7 @@
 # check=error=true
 
 # Latest version of node: https://hub.docker.com/_/node/tags
-FROM node:26.13.1-trixie-slim AS node
+FROM node:26.14.0-trixie-slim AS node
 
 ARG TARGETARCH
 ARG DEBIAN_FRONTEND=noninteractive
