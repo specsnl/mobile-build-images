@@ -79,7 +79,7 @@ ENTRYPOINT ["fixuid", "-q"]
 CMD ["bash"]
 
 # Latest version of eclipse-temurin: https://hub.docker.com/_/eclipse-temurin/tags
-FROM eclipse-temurin:21.0.13_9-jdk-noble AS jdk
+FROM eclipse-temurin:21.0.13.1_2-jdk-noble AS jdk
 
 FROM node AS android
 
