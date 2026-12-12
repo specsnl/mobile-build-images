@@ -51,7 +51,7 @@ run: build a derived image with `sdkmanager --install '<package>'` for packages 
 ### The android image is amd64-only
 
 Google ships the native Android build-tools (`aapt2`, `zipalign`, ...), platform-tools, the NDK and the `sdkmanager` of
-the command-line tools 23 only for Linux x86_64. The Android Gradle plugin downloads its own `aapt2` from Google's Maven
+the command-line tools 24 only for Linux x86_64. The Android Gradle plugin downloads its own `aapt2` from Google's Maven
 repository, but that one has a Linux arm64 build only from plugin version 9.5 on, and Capacitor 8 uses 8.13. So the
 `android` image is only published for `linux/amd64`.
 

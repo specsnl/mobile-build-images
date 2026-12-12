@@ -87,7 +87,7 @@ ARG USER=code
 ARG GROUP=code
 
 # Latest version of the command-line tools: https://developer.android.com/studio#command-line-tools-only
-ARG ANDROID_CMDLINE_TOOLS_VERSION=16111833
+ARG ANDROID_CMDLINE_TOOLS_VERSION=17093898
 ARG ANDROID_PLATFORM_VERSION=36
 # The build-tools of the platform: https://developer.android.com/tools/releases/build-tools
 ARG ANDROID_BUILD_TOOLS_VERSION=36.0.0
