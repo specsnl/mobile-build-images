@@ -157,7 +157,7 @@ ARG GROUP=code
 ARG DEBIAN_FRONTEND=noninteractive
 
 # Latest version of fastlane: https://rubygems.org/gems/fastlane
-ARG FASTLANE_VERSION=2.242.0
+ARG FASTLANE_VERSION=2.243.0
 
 ENV BUNDLE_PATH="$XDG_CACHE_HOME/bundle"
 ENV GEM_SPEC_CACHE="$XDG_CACHE_HOME/gem/specs"
