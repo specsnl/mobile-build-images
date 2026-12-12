@@ -2,7 +2,7 @@
 # check=error=true
 
 # Latest version of node: https://hub.docker.com/_/node/tags
-FROM node:26.13.1-trixie-slim AS node
+FROM node:26.15.0-trixie-slim AS node
 
 ARG TARGETARCH
 ARG DEBIAN_FRONTEND=noninteractive
@@ -13,7 +13,7 @@ ARG XDG_CACHE_HOME=/cache
 ENV XDG_CACHE_HOME="$XDG_CACHE_HOME"
 
 # Latest version of pnpm: https://www.npmjs.com/package/pnpm
-ARG PNPM_VERSION=12.23.0
+ARG PNPM_VERSION=12.29.0
 
 # Latest version of fixuid: https://github.com/boxboat/fixuid/releases/latest
 ARG FIXUID_VERSION=0.6.0
@@ -79,7 +79,7 @@ ENTRYPOINT ["fixuid", "-q"]
 CMD ["bash"]
 
 # Latest version of eclipse-temurin: https://hub.docker.com/_/eclipse-temurin/tags
-FROM eclipse-temurin:21.0.13_9-jdk-noble AS jdk
+FROM eclipse-temurin:21.0.13.1_2-jdk-noble AS jdk
 
 FROM node AS android
 
@@ -87,10 +87,10 @@ ARG USER=code
 ARG GROUP=code
 
 # Latest version of the command-line tools: https://developer.android.com/studio#command-line-tools-only
-ARG ANDROID_CMDLINE_TOOLS_VERSION=16111833
+ARG ANDROID_CMDLINE_TOOLS_VERSION=17093898
 ARG ANDROID_PLATFORM_VERSION=36
 # The build-tools of the platform: https://developer.android.com/tools/releases/build-tools
-ARG ANDROID_BUILD_TOOLS_VERSION=36.0.0
+ARG ANDROID_BUILD_TOOLS_VERSION=36.1.0
 # The default build-tools of the Android Gradle plugin 8.13, used by Capacitor 8. The plugin installs a missing default
 # at build time, which would be lost with the container.
 ARG ANDROID_AGP_BUILD_TOOLS_VERSION=35.0.0
@@ -157,7 +157,7 @@ ARG GROUP=code
 ARG DEBIAN_FRONTEND=noninteractive
 
 # Latest version of fastlane: https://rubygems.org/gems/fastlane
-ARG FASTLANE_VERSION=2.242.0
+ARG FASTLANE_VERSION=2.243.0
 
 ENV BUNDLE_PATH="$XDG_CACHE_HOME/bundle"
 ENV GEM_SPEC_CACHE="$XDG_CACHE_HOME/gem/specs"

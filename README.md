@@ -33,7 +33,7 @@ The images are built from the targets of the one [`Dockerfile`](Dockerfile).
 - **android** (`linux/amd64` only), built on `node`
     - JDK 21 (Eclipse Temurin), in `JAVA_HOME=/opt/java/openjdk`.
     - The Android SDK in `ANDROID_HOME=/opt/android-sdk`: the command-line tools (`sdkmanager`), platform-tools,
-      platform 36 and build-tools 36.0.0 and 35.0.0. 35.0.0 is the default of the Android Gradle plugin 8.13 that
+      platform 36 and build-tools 36.1.0 and 35.0.0. 35.0.0 is the default of the Android Gradle plugin 8.13 that
       Capacitor 8 uses. The SDK licenses are accepted at build time.
     - Gradle is not installed: projects run the Gradle wrapper (`./gradlew`), with `GRADLE_USER_HOME=/cache/gradle`.
 - **fastlane** (`linux/amd64`, `linux/arm64`), built on `node`
@@ -51,7 +51,7 @@ run: build a derived image with `sdkmanager --install '<package>'` for packages 
 ### The android image is amd64-only
 
 Google ships the native Android build-tools (`aapt2`, `zipalign`, ...), platform-tools, the NDK and the `sdkmanager` of
-the command-line tools 23 only for Linux x86_64. The Android Gradle plugin downloads its own `aapt2` from Google's Maven
+the command-line tools 24 only for Linux x86_64. The Android Gradle plugin downloads its own `aapt2` from Google's Maven
 repository, but that one has a Linux arm64 build only from plugin version 9.5 on, and Capacitor 8 uses 8.13. So the
 `android` image is only published for `linux/amd64`.
 
