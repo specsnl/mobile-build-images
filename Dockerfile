@@ -13,7 +13,7 @@ ARG XDG_CACHE_HOME=/cache
 ENV XDG_CACHE_HOME="$XDG_CACHE_HOME"
 
 # Latest version of pnpm: https://www.npmjs.com/package/pnpm
-ARG PNPM_VERSION=12.23.0
+ARG PNPM_VERSION=12.29.0
 
 # Latest version of fixuid: https://github.com/boxboat/fixuid/releases/latest
 ARG FIXUID_VERSION=0.6.0
