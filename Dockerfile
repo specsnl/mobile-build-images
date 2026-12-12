@@ -90,7 +90,7 @@ ARG GROUP=code
 ARG ANDROID_CMDLINE_TOOLS_VERSION=17093898
 ARG ANDROID_PLATFORM_VERSION=36
 # The build-tools of the platform: https://developer.android.com/tools/releases/build-tools
-ARG ANDROID_BUILD_TOOLS_VERSION=36.0.0
+ARG ANDROID_BUILD_TOOLS_VERSION=36.1.0
 # The default build-tools of the Android Gradle plugin 8.13, used by Capacitor 8. The plugin installs a missing default
 # at build time, which would be lost with the container.
 ARG ANDROID_AGP_BUILD_TOOLS_VERSION=35.0.0
