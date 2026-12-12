@@ -6,6 +6,13 @@ All notable changes to the images are documented in this file. The format is bas
 
 ## [Unreleased]
 
+### Changed
+
+- `node` image: Node.js 26.15.0 and pnpm 12.29.0.
+- `android` image: Eclipse Temurin 21.0.13.1+2, the Android SDK command-line tools 24.0 and build-tools 36.1.0
+  instead of 36.0.0 (35.0.0 stays for the Android Gradle plugin 8.13).
+- `fastlane` image: fastlane 2.243.0.
+
 ## [1.0.0] - 2026-11-25
 
 ### Added
