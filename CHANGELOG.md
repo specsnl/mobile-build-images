@@ -6,6 +6,8 @@ All notable changes to the images are documented in this file. The format is bas
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-13
+
 ### Changed
 
 - `node` image: Node.js 26.15.0 and pnpm 12.29.0.
@@ -26,5 +28,6 @@ All notable changes to the images are documented in this file. The format is bas
   and store uploads, and `install-transporter` to install Apple's Transporter for Linux into `/cache/itms`. Published
   for `linux/amd64` and `linux/arm64`; Transporter only runs on `linux/amd64`.
 
-[Unreleased]: https://github.com/specsnl/mobile-build-images/compare/1.0.0...HEAD
+[Unreleased]: https://github.com/specsnl/mobile-build-images/compare/1.1.0...HEAD
+[1.1.0]: https://github.com/specsnl/mobile-build-images/releases/tag/1.1.0
 [1.0.0]: https://github.com/specsnl/mobile-build-images/releases/tag/1.0.0
