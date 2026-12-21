@@ -9,6 +9,7 @@ All notable changes to the images are documented in this file. The format is bas
 ### Changed
 
 - All images: Node.js 26.15.1.
+- All images: pnpm 12.30.1.
 
 ## [1.1.0] - 2026-12-13
 
