@@ -6,6 +6,10 @@ All notable changes to the images are documented in this file. The format is bas
 
 ## [Unreleased]
 
+### Changed
+
+- All images: Node.js 26.15.1.
+
 ## [1.1.0] - 2026-12-13
 
 ### Changed
