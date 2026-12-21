@@ -129,7 +129,7 @@ RUN --mount=type=tmpfs,target=/tmp \
 USER $USER:$GROUP
 
 # Latest version of debian: https://hub.docker.com/_/debian/tags
-FROM debian:trixie-20261123-slim AS zsign
+FROM debian:trixie-20261218-slim AS zsign
 
 ARG DEBIAN_FRONTEND=noninteractive
 

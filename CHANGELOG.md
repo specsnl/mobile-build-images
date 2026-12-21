@@ -10,6 +10,7 @@ All notable changes to the images are documented in this file. The format is bas
 
 - All images: Node.js 26.15.1.
 - All images: pnpm 12.30.1.
+- `fastlane` image: zsign is built on `debian:trixie-20261218-slim`.
 
 ## [1.1.0] - 2026-12-13
 
