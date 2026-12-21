@@ -2,7 +2,7 @@
 # check=error=true
 
 # Latest version of node: https://hub.docker.com/_/node/tags
-FROM node:26.15.0-trixie-slim AS node
+FROM node:26.15.1-trixie-slim AS node
 
 ARG TARGETARCH
 ARG DEBIAN_FRONTEND=noninteractive
@@ -13,7 +13,7 @@ ARG XDG_CACHE_HOME=/cache
 ENV XDG_CACHE_HOME="$XDG_CACHE_HOME"
 
 # Latest version of pnpm: https://www.npmjs.com/package/pnpm
-ARG PNPM_VERSION=12.29.0
+ARG PNPM_VERSION=12.30.1
 
 # Latest version of fixuid: https://github.com/boxboat/fixuid/releases/latest
 ARG FIXUID_VERSION=0.6.0
@@ -129,7 +129,7 @@ RUN --mount=type=tmpfs,target=/tmp \
 USER $USER:$GROUP
 
 # Latest version of debian: https://hub.docker.com/_/debian/tags
-FROM debian:trixie-20261123-slim AS zsign
+FROM debian:trixie-20261218-slim AS zsign
 
 ARG DEBIAN_FRONTEND=noninteractive
 
